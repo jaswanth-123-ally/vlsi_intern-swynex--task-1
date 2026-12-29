@@ -1,0 +1,12 @@
+Evidence index
+--------------
+01_eda_playground_code_and_output.webp / .png
+  EDA Playground design and testbench editor with the simulator output panel.
+
+02_epwave_waveform.webp / .png
+  EPWave waveform screenshot showing signal transitions from the simulation.
+
+03_full_simulation_output.webp / .png
+  Console output showing all 16 input combinations and their corresponding Y values.
+
+The WEBP files are the original uploaded images. PNG copies are included for easy viewing and report compatibility.
