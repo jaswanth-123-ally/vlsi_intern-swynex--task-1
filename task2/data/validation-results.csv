@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (T08: reset=0 enable=1 input_a=1 input_b=1),1,1,PASS,"RTL testbench: combination 0111; waveform evidence/waveform.png; rerun simulation for full log"
+T02,Missing or empty input (input_a blank),Reject incomplete record,"Rejected: input_a is missing; output not evaluated",PASS,"Input validation policy; missing value is not converted to 0"
+T03,Constraint violation (input_a=2),Reject non-binary input,"Rejected: input_a=2 is outside allowed set {0,1}; output not evaluated",PASS,"Input validation policy; invalid value is not applied to 1-bit RTL"
